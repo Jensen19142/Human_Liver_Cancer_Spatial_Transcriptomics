@@ -1,10 +1,10 @@
 # Spatial Transcriptomics of Human Liver Cancer
 
-### A Personal Bioinformatics Exploration
+### A Personal Bioinformatics Project
 
 ## Overview
 
-This project explores the intersection of computer science, molecular biology, and biomedical data analysis through spatial transcriptomics.
+This personal project explores the intersection of computer science, molecular biology, and biomedical data analysis through spatial transcriptomics.
 
 Motivated by my personal interest in computational biology, I analyzed publicly available human liver cancer data generated using the 10x Genomics Xenium In Situ platform.
 
